@@ -1,0 +1,563 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: black;
+    margin: auto;
+    padding: auto;
+}
+header nav ul{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+nav>ul>li{
+    float: left;
+}
+.stack{
+    margin-left: 40px;
+    padding-bottom: 15px;
+
+}
+.nav{
+    padding-top: 10px;
+    float: left;
+    padding-right: 25px;
+}
+.green{
+    color: rgb(38, 159, 38);
+}
+nav li span{
+    color: lightgray;
+}
+nav li span+a{
+    color: rgb(59, 196, 59);
+}
+.follow{
+    float: right;
+    margin-top: -50px;
+}
+.button{
+    float: left;
+    margin-top: 20px;
+    background-color: rgb(16, 40, 16);
+    color: white
+}
+.follow a{
+    color: rgb(202, 132, 202);
+}
+
+.search{
+    color: rgb(50, 197, 50);
+}
+header{
+    border-bottom: 1px solid lightgray;
+}
+.aside1{
+    background: rgb(28, 58, 28);
+    width: 100%;
+    margin-left: 70px;
+}
+.aside1 span, .short, .link{
+    float: left;
+    padding-right: 5px;
+    background-color: rgb(19, 162, 19);
+    
+}
+.aside1 span{
+    color: white;
+    font-weight: bold;
+}
+.aside1 .short{
+    color: lightgray;
+    
+}
+.aside1 .link{
+    color: white;
+
+}
+.left-col::after{
+    content: "";
+    display: block;
+    clear: both;
+}
+.left-col{
+    clear: both;
+    float: left;
+    width: 60%;
+}
+.right-col{
+    float: right; 
+    width: 40%;
+    padding-left:18px;
+}
+.left-col::after, .right-col::after, header nav ul::after{
+    content: "";
+    display: block;
+    clear: both;
+
+}
+.left-col .black, .left-col .green{
+    float: left;
+    padding-right: 5px;
+
+}
+.left-col .a{
+    float: left;
+    width: 64%; 
+    margin-right: 2%;
+    position: relative;
+}
+.left-col .b{
+    float: right;
+    width: 34%;
+
+}
+.left-col .a img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.left-col .a .left, .left-col .a .right{
+    position:absolute; 
+    bottom:18px; 
+    z-index:2;
+    padding-top: 10px 14px;
+}
+.left h2{
+    background-color: rgb(78, 69, 69);
+    margin-left: -10px;
+    margin-top: -20px;
+}
+.left h2, .right h4, .right p{
+    float: left;
+    font-size: 18px;
+    margin-top: -100px;
+    
+}
+.right{
+    margin-right: 10px;
+    margin-top: 70px;
+    padding-left: 40px;
+    margin-bottom: 100px;
+    margin-left: 20px;
+   
+}
+.left-col .a .right>h4{
+    color: rgb(24, 154, 24);
+    margin:0 0 6px; 
+    font-size:12px; ; 
+    text-transform:uppercase; 
+}
+.left-col p{
+    margin-top: 50px;
+}
+
+
+.left-col .a .left{
+    left:18px; 
+    background: black; 
+    color: white; 
+    font-weight:700; 
+}
+.left-col .a .right{
+  right:18px; 
+  background: black; 
+  width:280px; 
+  box-shadow:0 2px 6px rgba(0,0,0,.15);
+}
+
+.left-col .a .right p{ 
+    margin:0; 
+    font-weight:600; 
+    color: white;
+}
+
+/* caption under hero */
+.left-col .a > p{ 
+    margin:10px 0 16px; 
+    color:#666; 
+}
+
+/* featured stories list */
+.left-col .b h2{ 
+    margin:0 0 10px; 
+}
+.left-col .b ul{ 
+    list-style:none; 
+    padding:0; 
+    margin:0; 
+}
+.left-col .b li{ 
+    overflow:hidden; 
+    padding:10px 0; 
+    border-bottom:1px solid white; 
+}
+.left-col .b img{
+  float:left; 
+  width:90px; 
+  height:66px; 
+  object-fit:cover; 
+  margin-right:10px; 
+  background: white;
+}
+.left-col .b h3{ 
+    margin:0 0 4px; 
+    font-size:16px; 
+    line-height:1.2; 
+}
+.left-col .b span{ 
+    font-size:12px; 
+    color:gray; 
+    margin-top: -7px;
+}
+
+/* LATEST/POPULAR bar spans full width under both subcolumns */
+.left-col .bas{ 
+    clear:both; 
+    border-top:1px solid white; 
+    margin-top:16px; 
+}
+.left-col .bas ul{ 
+    list-style:none; 
+    margin:0; 
+    padding:10px 0; 
+}
+.left-col .bas li{ 
+    float:left; 
+    margin-right:18px; 
+    font-weight:700; 
+}
+.bas ul>li{
+    background: white;
+}
+.bas li+li{
+    color: lightgray;
+    background: lightgray;
+}
+.left-col .bas::after{ 
+    content:""; 
+    display:block; 
+    clear:both; 
+
+}
+
+header nav ul{ 
+    margin:0; 
+    padding:10px 12px; 
+}
+nav>ul>li{ 
+    float:left; 
+}
+.stack{ 
+    float:left; 
+    margin-left:40px; 
+}
+.follow{ 
+    float:right; 
+    margin-top:-50px; 
+}
+header{ 
+    border-bottom:1px solid rgb(219, 217, 217); 
+}
+
+.right-col .top{
+    background:#eef3f5;
+    border:1px solid #cfd7da;
+    border-radius:6px;
+    padding:14px 16px;
+    margin-bottom:14px;
+}
+.right-col .top h2{
+    margin:0;
+    font-size:22px;
+    line-height:1.25;
+    font-weight:700;
+}
+.right-col .top h2 a{
+    color:#19a55b;               
+    margin-left:6px;
+}
+
+
+.right-col .bottom{
+    border:1px solid #dfe5e8;
+    border-radius:6px;
+    background:#fff;
+    overflow:hidden;
+}
+
+
+.right-col .title{
+    background:#137a3b;          
+    padding:10px 14px;
+    border-bottom:1px solid #0f672f;
+}
+.right-col .title h3{
+    margin:0;
+    color:#fff;
+    font-weight:800;
+    font-size:14px;
+
+}
+
+
+.right-col .form{ 
+    padding:4px 0; 
+}
+.right-col fieldset{
+    margin:0;
+    padding:0; 
+    border:0;
+}
+.right-col label{
+    display:block;
+    padding:14px 16px;
+    border-bottom:1px solid #eef2f4;
+    
+}
+.right-col label:last-child{ 
+    border-bottom:0; 
+}
+
+.right-col input[type="checkbox"]{
+    float:left;
+    margin:4px 10px 0 0;
+}
+
+.right-col label span{
+    display:block;
+    font-weight:700;
+    font-size:15px;
+}
+.right-col label p{
+    margin:4px 0 0;
+    font-size:13px;
+    color:#6b7a86;
+    line-height:1.35;
+}
+
+/* Email*/
+.right-col .email{
+    border-top:1px solid #eef2f4;
+    padding:12px 14px 14px;
+}
+.right-col .email input[type="email"]{
+    width:62%;
+    padding:10px 12px;
+    border:1px solid #cfd7da;
+    border-radius:4px 0 0 4px;
+    
+}
+.right-col .email button{
+    width:35%;
+    padding:11px 12px;
+    border:0;
+    background:#19a55b;           
+    color:#fff;
+    font-weight:800;
+    border-radius:0 4px 4px 0;
+
+}
+.right-col .email a{
+    display:inline-block;
+    margin-top:10px;
+    color: rgb(133, 122, 122);
+    font-weight:700;
+    font-size:13px;
+    margin-left: 80px;
+}
+
+
+/*responsiveness for tablets*/
+@media (max-width: 1024px) {
+
+  header nav ul { 
+    padding: 8px 10px; 
+}
+  .stack { 
+    margin-left: 16px; 
+}
+  .nav { 
+    padding-right: 14px; 
+}
+
+  .aside1 { 
+    margin-left: 0; 
+}
+
+  .left-col, .right-col {
+
+    float: none;
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .left-col .a, .left-col .b {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  .left-col .a .right {
+    right: 12px; 
+    width: 260px; 
+}
+  .left-col .a .left  {
+    left: 12px; 
+}
+
+  .left-col .b img {
+    width: 110px; 
+    height: 80px; 
+}
+
+  .right-col .email input[type="email"] {
+    width: 68%; 
+}
+  .right-col .email button {
+    width: 30%; 
+}
+  .right-col .email a {
+    margin-left: 0; 
+}
+}
+
+/* for Small phones */
+@media (max-width: 767.98px) {
+
+  html, body { 
+    overflow-x: hidden;
+}
+
+  nav > ul > li,
+  .stack,
+  .follow,
+  .button, header nav ul li {
+    float: none;
+    width: 100%;
+  }
+  header nav ul { 
+    text-align: center; 
+}
+  nav > ul > li,
+  .stack .nav { 
+    display: inline-block; 
+}
+  .stack { 
+    margin-left: 0; 
+    padding-bottom: 6px; 
+}
+  .nav { 
+    padding-right: 10px; 
+    padding-top: 6px; 
+}
+
+  .follow { 
+    margin-top: 8px; 
+    text-align: center; 
+}
+  .follow form { 
+    margin-top: 6px; 
+}
+  .follow .button { 
+    margin-top: 8px; 
+}
+
+  .aside1 {
+    padding: 10px 12px;
+    margin-left: 0;
+  }
+  .aside1 p { 
+    margin: 0; 
+}
+  .aside1 span, .aside1 .short, .aside1 .link { 
+    float: none; 
+    display: inline; 
+}
+
+  /* we stack main columns */
+  .left-col,
+  .right-col {
+    float: none;
+    width: 100%;
+    padding-left: 0;
+  }
+
+  /* within left column */
+  .left-col .a,
+  .left-col .b {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+  }
+
+  
+  .left-col .a .left h2,
+  .left-col .a .right p { 
+    font-size: 14px; 
+}
+  .left-col .a .right { 
+    width: auto; 
+    left: 12px; 
+    right: 12px; 
+}
+  .left-col .a .left  { 
+    left: 12px; 
+}
+  .left-col .a > p    { 
+    margin-top: 8px; 
+}
+
+
+  .left-col .b li { 
+    padding: 12px 0; 
+}
+  .left-col .b img {
+    float: none;
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 0 8px;
+  }
+  .left-col .b h3 { 
+    font-size: 15px; 
+}
+
+  /* LATEST/POPULAR bar */
+  .left-col .bas ul { 
+    padding: 10px 12px; 
+}
+  .left-col .bas li { 
+    float: none; 
+    display: inline-block; 
+    margin-right: 14px; 
+}
+
+  /* Right column */
+  .right-col .top { 
+    margin-top: 14px; 
+}
+  .right-col .title h3 { 
+    font-size: 13px; 
+}
+
+  /* Newsletter */
+  .right-col .email input[type="email"], .right-col .email button {
+    width: 100%;
+    border-radius: 4px;
+  }
+  .right-col .email button { 
+    margin-top: 8px; 
+}
+  .right-col .email a { 
+    display: block; 
+    margin: 10px 0 0; 
+}
+}
+
